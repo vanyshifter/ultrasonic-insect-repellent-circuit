@@ -1,0 +1,7 @@
+IC CD4047
+BC557 Transistor (2x)
+BC547 Transistor (2x)
+Piezo Buzzer
+Potentiometer 47KΩ
+Capacitors and resistors
+12V A23 battery
